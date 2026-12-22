@@ -1,0 +1,8 @@
+- insert:
+    - id: project-plugins
+      name: dsh-project-plugins
+      config:
+        trustedRoots: []
+        untrustedRoots: []
+        startup: background
+        idleTtlMs: 300000
